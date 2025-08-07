@@ -5,9 +5,9 @@ This is an AI Chat Bot built using HTML, CSS, JavaScript, and Python (Flask). It
 ## Features
 
 - Real-time AI-based responses
+-Basic ai bot
 - User-friendly interface
-- Built with Flask backend
-- Interactive design with animations
+- build with using python 
 
 ## How to Run
 
@@ -18,5 +18,5 @@ git clone https://github.com/Maheswari663/Ai_Chat-bot.git
 # Step 2: Move into the folder
 cd Ai_Chat-bot
 
-# Step 3: Run Flask server
+# Step 3: Run python 
 python app.py
